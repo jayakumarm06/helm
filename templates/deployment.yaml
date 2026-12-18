@@ -6,7 +6,7 @@ metadata:
     app: nginx
     purpose: helm-demo
 spec:
-  replicas: "{{ .Values.deployment.replicas }}"
+  replicas: {{ .Values.deployment.replicas }}
   selector:
     matchLabels:
       app: nginx
