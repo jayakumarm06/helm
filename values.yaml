@@ -1,0 +1,7 @@
+deployment:
+  replicas: 1
+  imageURL: nginx
+  imageVersion: "1.26"
+
+service:
+  type: ClusterIP
